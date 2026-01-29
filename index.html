@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOLO STUDIO | The Signature v3.0</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="solo-terminal">
+        <header class="terminal-header">
+            <span class="status-dot"></span>
+            <span class="studio-name">SOLO STUDIO // CORE_ENGINE_v3.0</span>
+        </header>
+        
+        <div id="game-wrapper">
+            <div id="start-screen">
+                <h1 class="pixel-title">THE SIGNATURE</h1>
+                <p class="studio-tagline">FORJADO POR SOLO STUDIO</p>
+                <div class="mission-brief">
+                    <p>Sincroniza 10 niveles de fragmentos.</p>
+                    <p>Mantén la estabilidad del núcleo.</p>
+                </div>
+                <button id="begin-button" class="btn-solo">INICIAR SECUENCIA</button>
+            </div>
+
+            <div id="ui-overlay" class="hidden">
+                <div class="stat-box">
+                    <label>ESTABILIDAD</label>
+                    <div class="progress-bar"><div id="stability-fill"></div></div>
+                </div>
+                <div class="stat-box">
+                    <label>NIVEL</label>
+                    <span id="level-num">01</span><span class="max-lvl">/10</span>
+                </div>
+                <div class="stat-box">
+                    <label>OBJETIVO</label>
+                    <span id="target-score">75</span>
+                </div>
+                <div class="stat-box">
+                    <label>PUNTOS</label>
+                    <span id="score">000</span>
+                </div>
+            </div>
+
+            <canvas id="gameCanvas"></canvas>
+            
+            <div id="overlay-msg" class="hidden">
+                <h2 id="msg-title" class="pixel-title">STATUS</h2>
+                <p id="msg-desc">Descripción...</p>
+                
+                <div id="leaderboard-container">
+                    <h3 class="gold-text">- TOP FIRMAS -</h3>
+                    <ul id="leaderboard-list"></ul>
+                </div>
+
+                <button onclick="resetGame()" class="btn-solo">REINTENTAR</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
